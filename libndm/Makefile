@@ -1,16 +1,16 @@
 #
-# Copyright (C) 2011-2023 NDM Systems, Inc. http://www.ndmsystems.com/
+# Copyright (C) 2011-2026 NDM Systems, Inc. http://www.ndmsystems.com/
 #
 
 include $(TOPDIR)/rules.mk
 
 PKG_NAME:=libndm
-PKG_VERSION:=1.1.30
+PKG_VERSION:=1.2.5
 PKG_RELEASE:=1
 
 PKG_SOURCE:=$(PKG_NAME)-$(PKG_VERSION).tar.gz
 PKG_SOURCE_URL:=https://codeload.github.com/keenetic/libndm/tar.gz/$(PKG_VERSION)?
-PKG_HASH:=68ad6acd7afe5a3009d6cfa4e4d25c24a00e65ce03e93d82572f6ab58971d181
+PKG_HASH:=8942fc065bb484ed18116a08d3ad6c7b97efe104113f6414b7380b035d98a3de
 
 PKG_LICENSE:=MIT
 PKG_LICENSE_FILE:=COPYING
