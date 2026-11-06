@@ -67,6 +67,9 @@ echo 'Info: All basic packages were installed...'
 
 ldconfig >/dev/null 2>&1
 
+# Disable BB auto updating
+opkg flag hold busybox
+
 # Fix for multiuser environment
 chmod 777 /opt/tmp
 
