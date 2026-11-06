@@ -1,20 +1,14 @@
 --- a/listen.c
 +++ b/listen.c
-@@ -142,10 +142,10 @@ int uh_socket_bind(const char *host, con
- 		.ai_flags = AI_PASSIVE,
+@@ -143,7 +143,7 @@ int uh_socket_bind(const char *host, con
  	};
  
--	if ((status = getaddrinfo(host, port, &hints, &addrs)) != 0) {
+ 	if ((status = getaddrinfo(host, port, &hints, &addrs)) != 0) {
 -		fprintf(stderr, "getaddrinfo(): %s\n", gai_strerror(status));
--		return 0;
--	}
-+	if ((status = getaddrinfo(host, port, &hints, &addrs)) != 0) {
 +//		fprintf(stderr, "getaddrinfo(): %s\n", gai_strerror(status));
-+		return 0;
-+	}
+ 		return 0;
+ 	}
  
- 	/* try to bind a new socket to each found address */
- 	for (p = addrs; p; p = p->ai_next) {
 --- a/main.c
 +++ b/main.c
 @@ -61,7 +61,7 @@ static void uh_config_parse(void)
@@ -35,7 +29,7 @@
  		"	-p [addr:]port  Bind to specified address and port, multiple allowed\n"
  #ifdef HAVE_TLS
  		"	-s [addr:]port  Like -p but provide HTTPS on this port\n"
-@@ -190,7 +190,7 @@ static void init_defaults_pre(void)
+@@ -191,7 +191,7 @@ static void init_defaults_pre(void)
  	conf.max_connections = 100;
  	conf.realm = "Protected Area";
  	conf.cgi_prefix = "/cgi-bin";

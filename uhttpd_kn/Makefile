@@ -1,9 +1,6 @@
+# Copyright (C) 2010-2026 Jo-Philipp Wich <jo@mein.io>
 #
-# Copyright (C) 2010-2015 Jo-Philipp Wich <jo@mein.io>
-#
-# This is free software, licensed under the GNU General Public License v2.
-# See /LICENSE for more information.
-#
+# SPDX-License-Identifier: GPL-2.0-only
 
 include $(TOPDIR)/rules.mk
 
@@ -12,9 +9,9 @@ PKG_RELEASE:=1
 
 PKG_SOURCE_PROTO:=git
 PKG_SOURCE_URL=$(PROJECT_GIT)/project/uhttpd.git
-PKG_SOURCE_DATE:=2025-10-03
-PKG_SOURCE_VERSION:=ebb92e6b339b88bbc6b76501b6603c52d4887ba1
-PKG_MIRROR_HASH:=5707caf08404c4da0fb2c618241c9e30145fd8e4e159a1b67637604da20998a9
+PKG_SOURCE_DATE:=2026-10-19
+PKG_SOURCE_VERSION:=ca796d7dec5697a2d1a7a42be79677f239b64282
+PKG_MIRROR_HASH:=187510e62e1bbbdf4109d7d8c2398c59af69f9a3cdc11e313964213ca31d0499
 PKG_MAINTAINER:=Felix Fietkau <nbd@nbd.name>
 PKG_LICENSE:=ISC
 
