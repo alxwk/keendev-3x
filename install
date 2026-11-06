@@ -68,6 +68,9 @@ logger -t installer 'Info: Установка пакетов прошла усп
 
 ldconfig >/dev/null 2>&1
 
+# Оотключить автообновление ВВ
+opkg flag hold busybox
+
 # Установка прав для многопользовательской среды
 chmod 777 /opt/tmp
 
